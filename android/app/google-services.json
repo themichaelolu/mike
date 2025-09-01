@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "454287450364",
+    "project_id": "mike-flu",
+    "storage_bucket": "mike-flu.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:454287450364:android:505f069fc611a6ef4df779",
+        "android_client_info": {
+          "package_name": "com.example.mike"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBkBL5kF9xYTr7jrRbOadgO2oFG5DfTS9I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
